@@ -131,6 +131,11 @@
     box-shadow: 6px 6px 0 #ffd600;
 }
 
+.expediente-card.cian {
+    border-color: #20d6c7;
+    box-shadow: 6px 6px 0 #20d6c7;
+}
+
 .expediente-top {
     display: flex;
     justify-content: space-between;

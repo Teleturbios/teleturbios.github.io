@@ -1,0 +1,252 @@
+[
+  {
+    _id: ObjectId('6ab928c446f40a489dc3d155'),
+    username: 'jose_luis',
+    password: 'admin_super_secret_password_ctf_777'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16c0'),
+    username: 'maria_g',
+    password: 'mypassword_2024'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16c1'),
+    username: 'carlos_dev',
+    password: 'dev_env_pass_123'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16c2'),
+    username: 'ana_martinez',
+    password: 'ana_secure_999'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16c3'),
+    username: 'luis_sysadmin',
+    password: 'root_access_granted_00'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16c4'),
+    username: 'elena_q',
+    password: 'qwertyuiop'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16c5'),
+    username: 'jorge_88',
+    password: 'jorge_pass_88'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16c6'),
+    username: 'laura_tester',
+    password: 'test_user_password'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16c7'),
+    username: 'david_gomez',
+    password: 'davidG!@#'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16c8'),
+    username: 'sara_connor',
+    password: 'skynet_is_down'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16c9'),
+    username: 'pablo_esc',
+    password: 'plata_o_plomo_77'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16ca'),
+    username: 'carmen_m',
+    password: 'carmen_123456'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16cb'),
+    username: 'raul_hack',
+    password: 'ctf_flag_{m0ng0_pwn3d}'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16cc'),
+    username: 'lucia_lopez',
+    password: 'lucia_l_pass'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16cd'),
+    username: 'diego_fernandez',
+    password: 'diegof_2023'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16ce'),
+    username: 'marta_ruiz',
+    password: 'ruiz_marta_!'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16cf'),
+    username: 'alberto_t',
+    password: 'alberto_test_111'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16d0'),
+    username: 'irene_s',
+    password: 'irene_secret_pass'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16d1'),
+    username: 'javier_perez',
+    password: 'javier_p_456'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16d2'),
+    username: 'sofia_garcia',
+    password: 'garcia_sofia_789'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16d3'),
+    username: 'manuel_h',
+    password: 'manuel_h_123'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16d4'),
+    username: 'patricia_n',
+    password: 'patricia_n_456'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16d5'),
+    username: 'andres_v',
+    password: 'andres_v_789'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16d6'),
+    username: 'claudia_d',
+    password: 'claudia_d_123'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16d7'),
+    username: 'ruben_c',
+    password: 'ruben_c_456'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16d8'),
+    username: 'beatriz_r',
+    password: 'beatriz_r_789'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16d9'),
+    username: 'ivan_m',
+    password: 'ivan_m_123'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16da'),
+    username: 'silvia_p',
+    password: 'silvia_p_456'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16db'),
+    username: 'victor_g',
+    password: 'victor_g_789'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16dc'),
+    username: 'natalia_l',
+    password: 'natalia_l_123'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16dd'),
+    username: 'roberto_f',
+    password: 'roberto_f_456'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16de'),
+    username: 'lorena_g',
+    password: 'lorena_g_789'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16df'),
+    username: 'hugo_m',
+    password: 'hugo_m_123'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16e0'),
+    username: 'alba_s',
+    password: 'alba_s_456'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16e1'),
+    username: 'guillermo_p',
+    password: 'guillermo_p_789'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16e2'),
+    username: 'cristina_r',
+    password: 'cristina_r_123'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16e3'),
+    username: 'oscar_t',
+    password: 'oscar_t_456'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16e4'),
+    username: 'teresa_v',
+    password: 'teresa_v_789'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16e5'),
+    username: 'alejandro_n',
+    password: 'alejandro_n_123'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16e6'),
+    username: 'raquel_d',
+    password: 'raquel_d_456'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16e7'),
+    username: 'marcos_c',
+    password: 'marcos_c_789'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16e8'),
+    username: 'belen_m',
+    password: 'belen_m_123'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16e9'),
+    username: 'joaquin_p',
+    password: 'joaquin_p_456'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16ea'),
+    username: 'nurya_g',
+    password: 'nurya_g_789'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16eb'),
+    username: 'fernando_l',
+    password: 'fernando_l_123'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16ec'),
+    username: 'blanca_f',
+    password: 'blanca_f_456'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16ed'),
+    username: 'eduardo_g',
+    password: 'eduardo_g_789'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16ee'),
+    username: 'carmen_h',
+    password: 'carmen_h_123'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16ef'),
+    username: 'ricardo_s',
+    password: 'ricardo_s_456'
+  },
+  {
+    _id: ObjectId('6ac4c485d2a03e42806c16f0'),
+    username: 'isabel_t',
+    password: 'isabel_t_789'
+  }
+]

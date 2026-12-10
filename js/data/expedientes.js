@@ -103,5 +103,34 @@ const expedientes = [
             "████████████████████████\n" +
             "████████████████████████",
         firma: "“Los trabajadores no deberían ser una línea de presupuesto.”"
+    },
+
+    {
+        numero: "005",
+        empresa: "IKEHAY",
+        delito: "ECOLOGÍA FALSA E INTOXICACIÓN",
+        estado: "ALERTA DE LABORATORIO",
+        descripcion: "EXPEDIENTE DE SATIRA FICTICIO: Ikehay es una empresa inventada para esta web. Se investigan supuestamente campañas ecológicas sin base, una intoxicación colectiva en la cafetería y la desaparición irregular de informes internos.",
+        archivos: [
+            "campana_planeta_verde.pdf",
+            "cafeteria_incidente_05.zip",
+            "analisis_sopa_sospechosa.xlsx",
+            "gestion_residuos_misteriosa.pdf",
+            "inventario_bronquios.txt"
+        ],
+        documento:
+            "INFORME IKEHAY — MATERIAL FICTICIO\n\n" +
+            "La campaña «Cero Huella, Cero Problemas» habría utilizado iconos verdes " +
+            "sobre envases fabricados con un 87 % de plástico muy poco reciclado.\n\n" +
+            "INCIDENTE DE CAFETERÍA: 14 empleados fingieron no estar enfermos " +
+            "tras ingerir la sopa especial del jueves. La dirección pidió borrarlo " +
+            "del calendario corporativo.\n\n" +
+            "HALLAZGOS ADICIONALES:\n" +
+            "— Contenedores ecológicos sin vaciar desde octubre.\n" +
+            "— Informe de residuos cambiado por un póster de hojas.\n" +
+            "— Sala secreta etiquetada «DEPÓSITO DE BUENAS INTENCIONES».\n\n" +
+            "████████████████████████████\n" +
+            "████ INFORMACIÓN DEL UNIVERSO FICTICIO ████",
+        firma: "“Ser verde no consiste en pintar las denuncias de color verde.”"
     }
 ];
