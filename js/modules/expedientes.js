@@ -51,7 +51,13 @@ function abrirExpediente(numero) {
             <h4>📁 ARCHIVOS RECUPERADOS</h4>
             <div class="archivos-adjuntos">
                 ${expediente.archivos
-                    .map(archivo => `<div>${archivo}</div>`)
+                    .map(archivo => {
+                        if (typeof archivo === "string") {
+                            return `<div>${archivo}</div>`;
+                        }
+
+                        return `<div><a href="${encodeURI(archivo.ruta)}" target="_blank" rel="noopener">${archivo.nombre}</a></div>`;
+                    })
                     .join("")}
             </div>
         </div>

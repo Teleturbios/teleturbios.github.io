@@ -11,7 +11,7 @@
  * - delito: Título del supuesto escándalo o incidente
  * - estado: Estado de la investigación ("INVESTIGACIÓN ABIERTA", "FILTRADA", etc.)
  * - descripcion: Resumen explicativo del expediente
- * - archivos: Lista de nombres de archivos digitales interceptados
+ * - archivos: Lista de archivos digitales interceptados, con ruta cuando están disponibles
  * - documento: Fragmento de texto con partes censuradas o redactadas
  * - firma: Frase irónica atribuida a Teleturbios
  * ============================================================================
@@ -110,16 +110,43 @@ const expedientes = [
         empresa: "IKEHAY",
         delito: "ECOLOGÍA FALSA E INTOXICACIÓN",
         estado: "ALERTA DE LABORATORIO",
-        descripcion: "EXPEDIENTE DE SATIRA FICTICIO: Ikehay es una empresa inventada para esta web. Se investigan supuestamente campañas ecológicas sin base, una intoxicación colectiva en la cafetería y la desaparición irregular de informes internos.",
+        descripcion: "Se investigan campañas ecológicas sin base, una intoxicación colectiva en la cafetería y la desaparición irregular de informes internos.",
         archivos: [
-            "campana_planeta_verde.pdf",
-            "cafeteria_incidente_05.zip",
-            "analisis_sopa_sospechosa.xlsx",
-            "gestion_residuos_misteriosa.pdf",
-            "inventario_bronquios.txt"
+            {
+                nombre: "Albaranes_Logistica_Origen_Suecia_IKEHAY.pdf",
+                ruta: "assets/Albaranes_Logistica_Origen_Suecia_IKEHAY.pdf"
+            },
+            {
+                nombre: "Anexo Completo de Reclamaciones y Partes Médicos - IKEHAY.pdf",
+                ruta: "assets/Anexo Completo de Reclamaciones y Partes Médicos - IKEHAY.pdf"
+            },
+            {
+                nombre: "Informe de Impacto Ambiental y Huella de Carbono - IKEHAY.pdf",
+                ruta: "assets/Informe de Impacto Ambiental y Huella de Carbono - IKEHAY.pdf"
+            },
+            {
+                nombre: "Informe de Tala Masiva y Bosques Protegidos - IKEHAY.pdf",
+                ruta: "assets/Informe de Tala Masiva y Bosques Protegidos - IKEHAY.pdf"
+            },
+            {
+                nombre: "Informe_Incidencias_Cafeteria_IKEHAY.pdf",
+                ruta: "assets/Informe_Incidencias_Cafeteria_IKEHAY.pdf"
+            },
+            {
+                nombre: "Informe_Origen_Muebles_Suecia_IKEHAY.pdf",
+                ruta: "assets/Informe_Origen_Muebles_Suecia_IKEHAY.pdf"
+            },
+            {
+                nombre: "SOP_Manipulacion_Etiquetado_Origen_Suecia_IKEHAY.pdf",
+                ruta: "assets/SOP_Manipulacion_Etiquetado_Origen_Suecia_IKEHAY.pdf"
+            },
+            {
+                nombre: "users-ikehay.txt",
+                ruta: "assets/users-ikehay.txt"
+            }
         ],
         documento:
-            "INFORME IKEHAY — MATERIAL FICTICIO\n\n" +
+            "INFORME IKEHAY\n\n" +
             "La campaña «Cero Huella, Cero Problemas» habría utilizado iconos verdes " +
             "sobre envases fabricados con un 87 % de plástico muy poco reciclado.\n\n" +
             "INCIDENTE DE CAFETERÍA: 14 empleados fingieron no estar enfermos " +
@@ -130,7 +157,7 @@ const expedientes = [
             "— Informe de residuos cambiado por un póster de hojas.\n" +
             "— Sala secreta etiquetada «DEPÓSITO DE BUENAS INTENCIONES».\n\n" +
             "████████████████████████████\n" +
-            "████ INFORMACIÓN DEL UNIVERSO FICTICIO ████",
+            "████████████████████████",
         firma: "“Ser verde no consiste en pintar las denuncias de color verde.”"
     }
 ];

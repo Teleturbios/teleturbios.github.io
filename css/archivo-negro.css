@@ -321,6 +321,16 @@
     padding: 5px 0;
 }
 
+.archivos-adjuntos a {
+    color: #00ff66;
+    overflow-wrap: anywhere;
+}
+
+.archivos-adjuntos a:hover,
+.archivos-adjuntos a:focus-visible {
+    color: #ffd600;
+}
+
 .archivos-adjuntos div::before,
 .archivos-falsos div::before {
     content: "> ";
